@@ -1,3 +1,7 @@
+# Project
+.playwright-mcp/
+.raw/
+
 # Obsidian
 # workspace.json is intentionally tracked — ships with pre-configured graph view
 # .obsidian/workspace.json
