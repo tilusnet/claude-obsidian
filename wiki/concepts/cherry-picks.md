@@ -10,10 +10,8 @@ tags:
   - claude-obsidian
 status: current
 related:
-  - "[[claude-obsidian-ecosystem]]"
   - "[[LLM Wiki Pattern]]"
 sources:
-  - "[[claude-obsidian-ecosystem-research]]"
 ---
 
 # Cherry-Picks: Feature Backlog

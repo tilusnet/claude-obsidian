@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "477f1cf965ca606e",
+        "id": "ee06619ee63ab947",
         "type": "tabs",
         "children": [
           {
-            "id": "a31de1b302cdc5cf",
+            "id": "a025cebbdf97a351",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "wiki/concepts/BERT.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "BERT"
             }
           }
         ]
@@ -90,6 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "wiki/sources/Bahdanau-Attention-1409.0473.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -99,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks"
+              "title": "Backlinks for Bahdanau-Attention-1409.0473"
             }
           },
           {
@@ -108,11 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "wiki/sources/Bahdanau-Attention-1409.0473.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links"
+              "title": "Outgoing links from Bahdanau-Attention-1409.0473"
             }
           },
           {
@@ -121,7 +127,7 @@
             "state": {
               "type": "tag",
               "state": {
-                "sortOrder": "frequency",
+                "sortOrder": "alphabetical",
                 "useHierarchy": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -150,12 +156,13 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "wiki/sources/Bahdanau-Attention-1409.0473.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline"
+              "title": "Outline of Bahdanau-Attention-1409.0473"
             }
           },
           {
@@ -164,15 +171,16 @@
             "state": {
               "type": "calendar",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "calendar"
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
-    "width": 300,
+    "width": 342.5,
     "collapsed": true
   },
   "left-ribbon": {
@@ -183,9 +191,66 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "obsidian-memos:Thino": false,
+      "obsidian-memos:Thino Super": false
     }
   },
-  "active": "a31de1b302cdc5cf",
-  "lastOpenFiles": []
+  "active": "5565f1231fe95c42",
+  "lastOpenFiles": [
+    "wiki/concepts/Embeddings.md",
+    "wiki/concepts/Transfer Learning.md",
+    "wiki/sources/BERT-1810.04805.md",
+    "wiki/entities/Jacob Devlin.md",
+    "scripts/__pycache__/rerank.cpython-312.pyc",
+    "scripts/__pycache__/bm25-index.cpython-312.pyc",
+    "scripts/__pycache__",
+    "wiki/concepts/BERT.md",
+    "wiki/concepts/DragonScale Memory.md",
+    "wiki/entities/OpenAI.md",
+    "wiki/concepts/Pro Hub Challenge.md",
+    "wiki/concepts/LLM Wiki Pattern.md",
+    "wiki/sources/claude-obsidian-ecosystem-research.md",
+    "wiki/entities/Claudian-YishenTu.md",
+    "wiki/sources/Transformer-Family-V2-Weng.md",
+    "wiki/sources/_index.md",
+    "wiki/references/transport-fallback.md",
+    "wiki/references/methodology-modes.md",
+    "wiki/references",
+    "wiki/questions/How does the LLM Wiki pattern work.md",
+    "wiki/questions",
+    "wiki/overview.md",
+    "wiki/meta/workflow-loop.gif",
+    "wiki/meta/wiki-graph-grow.gif",
+    "wiki/meta/welcome-canvas.gif",
+    "wiki/meta/tiling-report-2026-04-24.md",
+    "wiki/meta/retrieval-benchmark-v1.7.md",
+    "wiki/meta/image-example-wiki-map-view.png",
+    "wiki/meta/image-example-graph-view.png",
+    "wiki/meta/full-audit-and-system-setup-session.md",
+    "wiki/meta/dragonscale-mechanism-overview.svg",
+    "wiki/meta/dragonscale-mechanism-overview.png",
+    "wiki/meta/dragonscale-frontier-graph.svg",
+    "wiki/meta/dragonscale-frontier-graph.png",
+    "wiki/meta/dragonscale-6-test-flow.svg",
+    "wiki/meta/dashboard.md",
+    "wiki/meta/dashboard.base",
+    "wiki/meta/claude-obsidian-v1.4-release-session.md",
+    "wiki/meta/claude-obsidian-v1.2.0-release-session.md",
+    "wiki/meta/boundary-frontier-2026-04-24.md",
+    "wiki/meta/2026-04-24-v1.6.0-release-session.md",
+    "wiki/meta/2026-04-15-slides-and-release-session.md",
+    "wiki/folds",
+    "wiki/comparisons",
+    "wiki/canvases/youtube-explainer.canvas",
+    "wiki/canvases/welcome.canvas",
+    "wiki/canvases/main.canvas",
+    "wiki/canvases/claude-obsidian-presentation.canvas",
+    "wiki/canvases",
+    "wiki/Wiki Map.canvas",
+    "wiki/entities/Jason Wei.md.tmp.86911.207c9201605a",
+    "Untitled.canvas",
+    "Untitled 1.canvas"
+  ]
 }
