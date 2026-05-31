@@ -170,7 +170,7 @@ Steps:
 2. **Discuss** key takeaways with the user. Ask: "What should I emphasize? How granular?" Skip this if the user says "just ingest it."
 3. **Create** source summary in `wiki/sources/`. Use the source frontmatter schema from `references/frontmatter.md`. Assign an address per the **Address Assignment** section below.
 4. **Create or update** entity pages for every person, org, product, and repo mentioned. One page per entity. Assign addresses to new entity pages.
-5. **Create or update** concept pages for significant ideas and frameworks. Assign addresses to new concept pages.
+5. **Create or update** concept pages for significant ideas and frameworks. Assign addresses to new concept pages. Also extract **foundational concepts the source assumes** — background knowledge the paper builds on but doesn't introduce — that don't yet have wiki pages. Ask: "What does this source take for granted that the wiki doesn't cover?"
 6. **Update** relevant domain page(s) and their `_index.md` sub-indexes.
 7. **Update** `wiki/overview.md` if the big picture changed.
 8. **Update** `wiki/index.md`. Add entries for all new pages.
