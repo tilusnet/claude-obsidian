@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "wiki/concepts/BERT.md",
+                "file": "wiki/concepts/GPT-1.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "BERT"
+              "title": "GPT-1"
             }
           }
         ]
@@ -53,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "LSTM",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -74,7 +74,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -171,8 +172,8 @@
             "state": {
               "type": "calendar",
               "state": {},
-              "icon": "calendar-with-checkmark",
-              "title": "Calendar"
+              "icon": "lucide-ghost",
+              "title": "calendar"
             }
           }
         ],
@@ -197,50 +198,50 @@
       "obsidian-memos:Thino Super": false
     }
   },
-  "active": "5565f1231fe95c42",
+  "active": "a025cebbdf97a351",
   "lastOpenFiles": [
+    "wiki/sources/GPT1-Language-Unsupervised-2018.md",
+    "wiki/concepts/BERT.md",
+    "wiki/entities/Andrej Karpathy.md",
     "wiki/concepts/Embeddings.md",
-    "wiki/concepts/Transfer Learning.md",
+    "wiki/sources/Transformer-Family-V2-Weng.md",
+    "wiki/sources/T5-1910.10683.md",
+    "wiki/sources/Scaling-Laws-2001.08361.md",
+    "wiki/sources/LLM-Core-Papers-2026-05-29.md",
+    "wiki/sources/InstructGPT-2203.02155.md",
+    "wiki/sources/Illustrated-Transformer-Alammar.md",
+    "wiki/sources/Illustrated-GPT2-Alammar.md",
+    "wiki/sources/GPT3-2005.14165.md",
+    "wiki/sources/Emergent-Abilities-2206.07682.md",
+    "wiki/sources/Chinchilla-2203.15556.md",
+    "wiki/sources/Bahdanau-Attention-1409.0473.md",
     "wiki/sources/BERT-1810.04805.md",
-    "wiki/entities/Jacob Devlin.md",
+    "wiki/sources/Attention-Is-All-You-Need-1706.03762.md",
+    "wiki/sources/Attention-Attention-Weng.md",
+    "wiki/meta/lint-report-2026-05-29.md",
+    "wiki/entities/Tom Brown.md",
+    "wiki/entities/OpenAI.md",
+    "wiki/entities/Long Ouyang.md",
+    "wiki/entities/Lilian Weng.md",
+    "wiki/entities/Jordan Hoffmann.md",
+    "wiki/entities/Jay Alammar.md",
+    "wiki/entities/Jason Wei.md",
     "scripts/__pycache__/rerank.cpython-312.pyc",
     "scripts/__pycache__/bm25-index.cpython-312.pyc",
     "scripts/__pycache__",
-    "wiki/concepts/BERT.md",
-    "wiki/concepts/DragonScale Memory.md",
-    "wiki/entities/OpenAI.md",
-    "wiki/concepts/Pro Hub Challenge.md",
-    "wiki/concepts/LLM Wiki Pattern.md",
-    "wiki/sources/claude-obsidian-ecosystem-research.md",
-    "wiki/entities/Claudian-YishenTu.md",
-    "wiki/sources/Transformer-Family-V2-Weng.md",
-    "wiki/sources/_index.md",
-    "wiki/references/transport-fallback.md",
-    "wiki/references/methodology-modes.md",
     "wiki/references",
-    "wiki/questions/How does the LLM Wiki pattern work.md",
     "wiki/questions",
-    "wiki/overview.md",
     "wiki/meta/workflow-loop.gif",
     "wiki/meta/wiki-graph-grow.gif",
     "wiki/meta/welcome-canvas.gif",
-    "wiki/meta/tiling-report-2026-04-24.md",
-    "wiki/meta/retrieval-benchmark-v1.7.md",
     "wiki/meta/image-example-wiki-map-view.png",
     "wiki/meta/image-example-graph-view.png",
-    "wiki/meta/full-audit-and-system-setup-session.md",
     "wiki/meta/dragonscale-mechanism-overview.svg",
     "wiki/meta/dragonscale-mechanism-overview.png",
     "wiki/meta/dragonscale-frontier-graph.svg",
     "wiki/meta/dragonscale-frontier-graph.png",
     "wiki/meta/dragonscale-6-test-flow.svg",
-    "wiki/meta/dashboard.md",
     "wiki/meta/dashboard.base",
-    "wiki/meta/claude-obsidian-v1.4-release-session.md",
-    "wiki/meta/claude-obsidian-v1.2.0-release-session.md",
-    "wiki/meta/boundary-frontier-2026-04-24.md",
-    "wiki/meta/2026-04-24-v1.6.0-release-session.md",
-    "wiki/meta/2026-04-15-slides-and-release-session.md",
     "wiki/folds",
     "wiki/comparisons",
     "wiki/canvases/youtube-explainer.canvas",
