@@ -25,7 +25,7 @@ A dense vector representation of a token, word, sentence, or document in a conti
 
 **Static embeddings** (pre-2018): one fixed vector per word regardless of context. word2vec, GloVe, fastText. The word "bank" has the same vector whether it means a riverbank or a financial institution.
 
-**Contextual embeddings** (2018+): each token gets a different vector depending on its surrounding context. ELMo introduced this with bidirectional LSTMs; [[BERT]] perfected it with deep bidirectional Transformer encoders.
+**Contextual embeddings** (2018+): each token gets a different vector depending on its surrounding context. [[ELMo]] introduced this with bidirectional [[LSTM|LSTMs]]; [[BERT]] perfected it with deep bidirectional Transformer encoders.
 
 ## Input Embeddings (BERT)
 
@@ -56,7 +56,7 @@ The Transformer has no inherent notion of sequence order — self-attention is p
 ## Gaps in This Wiki
 
 - word2vec / GloVe / fastText lineage not yet ingested
-- ELMo (shallow bidirectional LSTM predecessor to BERT) not yet ingested
+- [[ELMo]] (shallow bidirectional [[LSTM]] predecessor to BERT) — now ingested; see [[ELMo]] concept page
 - Sentence embeddings / dense retrieval (used in the wiki-retrieve pipeline) not yet ingested
 - Embedding fine-tuning vs. frozen embeddings trade-offs not covered
 

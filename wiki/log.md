@@ -25,6 +25,22 @@ Parse recent entries: `grep "^## \[" wiki/log.md | head -10`
 
 ---
 
+## [2026-06-26] ingest | Deep Contextualized Word Representations (ELMo)
+- Source: `.raw/articles/peters-elmo-deep-contextualized-2018.md`
+- URL: https://arxiv.org/abs/1802.05365
+- Summary: [[peters-elmo-2018]]
+- Pages created: [[ELMo]], [[peters-elmo-2018]]
+- Pages updated: [[LSTM]], [[Embeddings]], [[index]]
+- Key insight: ELMo's layer-mixture formula (learned weighted sum over ALL biLSTM layers) is what makes contextual representations task-general — lower layers encode syntax, higher layers encode semantics, and each downstream task learns its own optimal mixture.
+
+## [2026-06-26] ingest | Understanding LSTM Networks (Olah, 2015)
+- Source: `.raw/articles/understanding-lstms-2015-08-27.md`
+- URL: https://colah.github.io/posts/2015-08-Understanding-LSTMs/
+- Summary: [[olah-understanding-lstms-2015]]
+- Pages created: [[LSTM]], [[olah-understanding-lstms-2015]]
+- Pages updated: [[Transformer Architecture]], [[Embeddings]], [[index]]
+- Key insight: LSTMs solve vanishing gradients via an additive cell state update — information persists by default, and gates only intervene to erase or write.
+
 ## [2026-04-24] save | v1.6.0 public release notes (Teams, Karpathy-style)
 - Type: release doc + visual assets
 - Locations (new): `docs/releases/v1.6.0.md` (346 lines, 6 sections, Karpathy-style prose), `wiki/meta/dragonscale-mechanism-overview.svg` (4-mechanism diagram with shared .vault-meta/ gate), `wiki/meta/dragonscale-6-test-flow.svg` (validation timeline), `wiki/meta/dragonscale-frontier-graph.svg` (M4 candidate + 3 filed pages)

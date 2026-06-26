@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "wiki/concepts/GPT-1.md",
+                "file": "wiki/concepts/Embeddings.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "GPT-1"
+              "title": "Embeddings"
             }
           }
         ]
@@ -74,8 +74,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -200,10 +199,14 @@
   },
   "active": "a025cebbdf97a351",
   "lastOpenFiles": [
-    "wiki/sources/GPT1-Language-Unsupervised-2018.md",
-    "wiki/concepts/BERT.md",
-    "wiki/entities/Andrej Karpathy.md",
-    "wiki/concepts/Embeddings.md",
+    "wiki/concepts/LSTM.md.tmp.75301.403e451b43c2",
+    "wiki/concepts/LSTM.md",
+    "wiki/concepts/ELMo.md",
+    "wiki/sources/peters-elmo-2018.md",
+    "wiki/concepts/_index.md",
+    "wiki/sources/_index.md",
+    "wiki/concepts/Transformer Architecture.md.tmp.75301.e6560a749c18",
+    "wiki/sources/olah-understanding-lstms-2015.md",
     "wiki/sources/Transformer-Family-V2-Weng.md",
     "wiki/sources/T5-1910.10683.md",
     "wiki/sources/Scaling-Laws-2001.08361.md",
@@ -212,6 +215,7 @@
     "wiki/sources/Illustrated-Transformer-Alammar.md",
     "wiki/sources/Illustrated-GPT2-Alammar.md",
     "wiki/sources/GPT3-2005.14165.md",
+    "wiki/sources/GPT1-Language-Unsupervised-2018.md",
     "wiki/sources/Emergent-Abilities-2206.07682.md",
     "wiki/sources/Chinchilla-2203.15556.md",
     "wiki/sources/Bahdanau-Attention-1409.0473.md",
@@ -222,10 +226,6 @@
     "wiki/entities/Tom Brown.md",
     "wiki/entities/OpenAI.md",
     "wiki/entities/Long Ouyang.md",
-    "wiki/entities/Lilian Weng.md",
-    "wiki/entities/Jordan Hoffmann.md",
-    "wiki/entities/Jay Alammar.md",
-    "wiki/entities/Jason Wei.md",
     "scripts/__pycache__/rerank.cpython-312.pyc",
     "scripts/__pycache__/bm25-index.cpython-312.pyc",
     "scripts/__pycache__",
@@ -250,7 +250,6 @@
     "wiki/canvases/claude-obsidian-presentation.canvas",
     "wiki/canvases",
     "wiki/Wiki Map.canvas",
-    "wiki/entities/Jason Wei.md.tmp.86911.207c9201605a",
     "Untitled.canvas",
     "Untitled 1.canvas"
   ]

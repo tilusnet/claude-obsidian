@@ -22,7 +22,7 @@ The dominant neural network architecture for language models, introduced in 2017
 
 ## Core Idea
 
-Prior sequence models (RNNs, LSTMs) processed tokens one-by-one, making them slow and prone to vanishing gradients. The Transformer processes the entire sequence in parallel using self-attention: each token attends to every other token simultaneously.
+Prior sequence models (RNNs, [[LSTM|LSTMs]]) processed tokens one-by-one, making them slow and prone to vanishing gradients. The Transformer processes the entire sequence in parallel using self-attention: each token attends to every other token simultaneously.
 
 ```
 Input → [Positional Encoding] → [N × (Multi-Head Attention + FFN)] → Output
@@ -62,4 +62,4 @@ The original dense Transformer has evolved along three axes:
 
 ## Related
 
-[[Attention Mechanism]] · [[BERT]] · [[GPT-2]] · [[GPT-3]] · [[T5]] · [[Scaling Laws]] · [[Google Brain]] · [[Ashish Vaswani]] · [[Jay Alammar]] · [[Lilian Weng]] · [[KV Cache]]
+[[Attention Mechanism]] · [[BERT]] · [[GPT-2]] · [[GPT-3]] · [[T5]] · [[Scaling Laws]] · [[Google Brain]] · [[Ashish Vaswani]] · [[Jay Alammar]] · [[Lilian Weng]] · [[KV Cache]] · [[LSTM]]

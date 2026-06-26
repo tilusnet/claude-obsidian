@@ -44,6 +44,8 @@ Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[Wiki Map]] | [[
 - [[Persistent Wiki Artifact]]: durable Markdown page as the LLM's memory object, distinct from ephemeral chat turns (status: developing)
 - [[Source-First Synthesis]]: provenance discipline; raw sources stay immutable while the wiki layer is synthesized and cited (status: developing)
 - [[Query-Time Retrieval]]: wiki query path synthesizes with citations; complementary to Obsidian's in-vault search (status: developing)
+- [[LSTM]] — Long Short-Term Memory; pre-Transformer sequence model with cell state and three gates; solved vanishing gradients in RNNs (status: developing)
+- [[ELMo]] — Embeddings from Language Models; first deep contextual word representations via biLSTM; layer-mixture innovation; bridged static embeddings and BERT (status: developing)
 
 ---
 
@@ -55,6 +57,9 @@ Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[Wiki Map]] | [[
 ---
 
 ## Sources
+
+- [[olah-understanding-lstms-2015]] — Olah (2015) blog post; canonical LSTM explainer; cell state, three gates, GRU variant
+- [[peters-elmo-2018]] — Peters et al. (NAACL 2018); introduced ELMo; biLSTM language model; layer-mixture contextual embeddings; SotA on 6 NLP benchmarks
 
 ---
 

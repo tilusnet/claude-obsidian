@@ -2,8 +2,26 @@
   "version": 1,
   "created": "2026-04-23",
   "description": "Ingest delta tracker and address map for the claude-obsidian vault. Do not hand-edit; wiki-ingest maintains this.",
-  "sources": {},
+  "sources": {
+    ".raw/articles/understanding-lstms-2015-08-27.md": {
+      "hash": "url-source",
+      "ingested_at": "2026-06-26",
+      "pages_created": ["wiki/sources/olah-understanding-lstms-2015.md", "wiki/concepts/LSTM.md"],
+      "pages_updated": ["wiki/index.md", "wiki/log.md", "wiki/concepts/Transformer Architecture.md", "wiki/concepts/Embeddings.md"]
+    },
+    ".raw/articles/peters-elmo-deep-contextualized-2018.md": {
+      "hash": "url-source",
+      "ingested_at": "2026-06-26",
+      "source_url": "https://arxiv.org/abs/1802.05365",
+      "pages_created": ["wiki/sources/peters-elmo-2018.md", "wiki/concepts/ELMo.md"],
+      "pages_updated": ["wiki/index.md", "wiki/log.md", "wiki/concepts/LSTM.md", "wiki/concepts/Embeddings.md"]
+    }
+  },
   "address_map": {
-    "wiki/concepts/DragonScale Memory.md": "c-000001"
+    "wiki/concepts/DragonScale Memory.md": "c-000001",
+    "wiki/sources/olah-understanding-lstms-2015.md": "c-000050",
+    "wiki/concepts/LSTM.md": "c-000051",
+    "wiki/sources/peters-elmo-2018.md": "c-000052",
+    "wiki/concepts/ELMo.md": "c-000053"
   }
 }
